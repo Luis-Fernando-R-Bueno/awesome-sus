@@ -13,5 +13,5 @@
 - [ ] A descrição é uma frase objetiva, em português, sem opinião e sem linguagem promocional.
 - [ ] O órgão está escrito do mesmo jeito que no resto da lista.
 - [ ] Não há o caractere `|` dentro das células.
-- [ ] Se criei uma categoria, atualizei também o Índice e a lista de categorias do [`docs/ABOUT.md`](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil/blob/main/docs/ABOUT.md#categories).
+- [ ] Se criei uma categoria, atualizei também o Índice e a lista de categorias do [`docs/ABOUT.md`](https://github.com/Luis-Fernando-R-Bueno/awesome-sus/blob/main/docs/ABOUT.md#categories).
 - [ ] Abri os links no navegador e eles funcionam.

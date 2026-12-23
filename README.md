@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🩺 Awesome Healthcare Brasil
+# 🩺 Awesome SUS
 
-_Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento de software e as páginas e ferramentas oficiais do SUS e da saúde suplementar, com fontes oficiais e uma descrição objetiva de cada referência._
+_Tudo sobre tecnologia para o SUS, num só lugar: LGPD, desenvolvimento de software e as páginas e ferramentas oficiais do Sistema Único de Saúde, com fontes oficiais e uma descrição objetiva de cada referência._
 
 [![Ver o índice](https://img.shields.io/badge/Ver%20o%20%C3%ADndice-14b8a6?style=for-the-badge&logo=bookstack&logoColor=111111)](#índice)
 [![Como contribuir](https://img.shields.io/badge/Como%20contribuir-111111?style=for-the-badge&logo=github&logoColor=white)](#como-contribuir)
@@ -12,7 +12,7 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento
 ![Status: em estruturação](https://img.shields.io/badge/status-em%20estrutura%C3%A7%C3%A3o-f59e0b?style=for-the-badge&labelColor=111111)
 ![Contribuições bem-vindas](https://img.shields.io/badge/contribui%C3%A7%C3%B5es-bem--vindas-14b8a6?style=for-the-badge&labelColor=111111)
 ![Idioma: português brasileiro](https://img.shields.io/badge/idioma-pt--BR-38bdf8?style=for-the-badge&labelColor=111111)
-![Licença](https://img.shields.io/github/license/Luis-Fernando-R-Bueno/awesome-healthcare-brasil?style=for-the-badge&labelColor=111111&color=c8b5ff)
+![Licença](https://img.shields.io/github/license/Luis-Fernando-R-Bueno/awesome-sus?style=for-the-badge&labelColor=111111&color=c8b5ff)
 
 ![Um coração vermelho sorridente bate no centro de um octógono, cercado por oito selos com as categorias da lista](assets/banner.svg)
 
@@ -38,14 +38,15 @@ _Tudo sobre tecnologia em saúde no Brasil, num só lugar: LGPD, desenvolvimento
     -   [Faturamento do SUS](#faturamento-do-sus)
     -   [Fontes Estaduais e Municipais](#fontes-estaduais-e-municipais)
     -   [Medicamentos e Assistência Farmacêutica](#medicamentos-e-assistência-farmacêutica)
-    -   [Saúde Suplementar](#saúde-suplementar)
 -   [Referências de Apoio](#referências-de-apoio)
+    -   [Canais de Novidades](#canais-de-novidades)
     -   [Compliance e Transparência](#compliance-e-transparência)
     -   [Financeiro](#financeiro)
     -   [Inteligência Artificial](#inteligência-artificial)
     -   [Legislação em Saúde](#legislação-em-saúde)
     -   [Órgãos Oficiais](#órgãos-oficiais)
     -   [Pesquisa](#pesquisa)
+    -   [Saúde Suplementar](#saúde-suplementar)
     -   [Segurança da Informação](#segurança-da-informação)
 
 ---
@@ -156,7 +157,6 @@ _APIs, padrões, terminologias e regras para quem constrói sistemas integrados 
 | [DICOM](https://www.dicomstandard.org/) | Padrão internacional para imagens médicas e informações associadas. | DICOM Standards Committee |
 | [DICOMweb](https://www.dicomstandard.org/using/dicomweb) | Serviços web do DICOM para consultar, recuperar e armazenar imagens médicas por APIs RESTful. | DICOM Standards Committee |
 | [IHE](https://www.ihe.net/) | Perfis de integração que mostram como combinar padrões como HL7 e DICOM em fluxos clínicos reais. | IHE International |
-| [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) | Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -194,8 +194,6 @@ _Projetos não oficiais, mantidos por pessoas ou equipes independentes. Eles nã
 | [SIGTAP](http://sigtap.datasus.gov.br/) | Tabela de procedimentos, medicamentos e OPM do SUS, também usada como vocabulário de codificação na RNDS. | DATASUS |
 | [CID-11](https://icd.who.int/browse/latest-release/mms/pt) | Versão em português da 11ª revisão da Classificação Internacional de Doenças, terminologia digital com adoção prevista no Brasil a partir de 2027. | OMS |
 | [CIAP-2](https://www.gov.br/saude/pt-br/composicao/sectics/daf/cuidado-farmaceutico-no-sus/materiais-de-apoio/classificacao-internacional-de-atencao-primaria-2a-edicao-tabela-ciap-2) | Classificação Internacional de Atenção Primária, usada no e-SUS APS para registrar motivos de consulta, problemas e procedimentos. | WONCA/Ministério da Saúde |
-| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Terminologia usada para padronizar eventos e procedimentos na saúde suplementar. | ANS |
-| [Classificação Brasileira Hierarquizada de Procedimentos Médicos (CBHPM)](https://amb.org.br/cbhpm/) | Classificação de procedimentos médicos com códigos e portes, usada como referência de valoração na saúde suplementar. | AMB |
 | [Classificação Brasileira de Ocupações (CBO)](https://cbo.mte.gov.br/cbosite/pages/home.jsf) | Classificação usada para identificar o profissional executante e validar a compatibilidade entre ocupação e procedimento no SIGTAP e nas guias TISS. | Ministério do Trabalho e Emprego |
 | [Denominações Comuns Brasileiras (DCB)](https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/dcb) | Nomes oficiais dos princípios ativos no Brasil, base para identificar medicamentos em prescrições e sistemas de dispensação. | ANVISA |
 | [SNOMED CT](https://www.snomed.org/) | Terminologia clínica internacional para representar diagnósticos, achados e procedimentos em registros eletrônicos. | SNOMED International |
@@ -210,7 +208,7 @@ _Projetos não oficiais, mantidos por pessoas ou equipes independentes. Eles nã
 
 ## Páginas e Ferramentas Oficiais
 
-_Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e da saúde suplementar._
+_Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS._
 
 </div>
 
@@ -241,7 +239,6 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 | [Cadastro Nacional de Usuários do SUS (CADSUS)](https://www.gov.br/conecta/catalogo/apis/cadsus-cadastro-de-usuarios-do-sus) | Cadastro que gera o número do Cartão Nacional de Saúde, usado para identificar o cidadão em todos os sistemas do SUS. | Ministério da Saúde |
 | [Busca por Médicos](https://portal.cfm.org.br/busca-medicos/) | Consulta pública do registro dos médicos nos Conselhos Regionais, útil para conferir o CRM e a situação do profissional. | CFM |
 | [Consultas ANVISA](https://consultas.anvisa.gov.br/) | Consulta dos registros de medicamentos, dispositivos médicos e empresas regularizados na ANVISA, útil para validar cadastros de produtos. | ANVISA |
-| [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar o cadastro de convênios. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -249,13 +246,12 @@ _Sistemas, cadastros, tabelas e consultas oficiais usados no dia a dia do SUS e 
 
 | Referência | Descrição | Órgão |
 | --- | --- | --- |
-| [TABNET](https://datasus.saude.gov.br/informacoes-de-saude-tabnet/) | Ferramenta pública para tabulação e consulta de bases de dados de saúde. | DATASUS |
+| [TabNetBD](https://tabnetbd.saude.gov.br/) | Nova plataforma de consulta e tabulação dos dados do SUS, lançada em dezembro de 2026 para substituir o TABNET aos poucos, à medida que as bases são migradas. | Ministério da Saúde |
+| [TABNET](https://datasus.saude.gov.br/informacoes-de-saude-tabnet/) | Ferramenta pública para tabulação e consulta de bases de dados de saúde, que continua com as bases ainda não migradas para o TabNetBD. | DATASUS |
+| [SUS 360º](https://sus360.saude.gov.br/) | Painéis estratégicos para a gestão da atenção especializada, como produção, cirurgias, oncologia, hemodiálise e capacidade instalada a partir do CNES. Acesso restrito a gestores. | Ministério da Saúde |
 | [Transferência de Arquivos do DATASUS](https://datasus.saude.gov.br/transferencia-de-arquivos/) | Download dos arquivos de microdados dos sistemas do SUS e de programas como o TabWin. | DATASUS |
 | [Portal de Dados Abertos do SUS](https://dadosabertos.saude.gov.br/) | Portal de dados abertos do Ministério da Saúde (antigo OpenDATASUS), com conjuntos de dados de sistemas do SUS para download. | Ministério da Saúde |
 | [Portal Brasileiro de Dados Abertos](https://dados.gov.br/) | Catálogo federal de dados abertos, com bases de saúde publicadas por diversos órgãos. | Governo Federal |
-| [ANS TABNET](https://www.ans.gov.br/anstabnet/) | Ferramenta para tabulação de dados de beneficiários, operadoras e planos da saúde suplementar. | ANS |
-| [D-TISS: Painel dos Dados do TISS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/d-tiss-painel-dos-dados-do-tiss) | Painel com quantidade e valores médios de procedimentos realizados por beneficiários de planos de saúde, a partir dos dados do TISS. | ANS |
-| [Dados Abertos da ANS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-abertos-1) | Bases abertas sobre operadoras, beneficiários e produção assistencial da saúde suplementar. | ANS |
 
 **[↑ Voltar ao índice](#índice)**
 
@@ -306,30 +302,29 @@ _Fontes oficiais de estados e municípios, ordenadas por UF. Valem apenas onde i
 
 **[↑ Voltar ao índice](#índice)**
 
-### Saúde Suplementar
-
-| Referência | Descrição | Órgão |
-| --- | --- | --- |
-| [ANS](https://www.gov.br/ans/) | Portal oficial da agência reguladora, ponto de partida para normas, padrões e sistemas da saúde suplementar. | ANS |
-| [Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) | Padrão obrigatório para troca de informações entre operadoras e prestadores de saúde. | ANS |
-| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Tabelas de códigos de procedimentos, materiais, medicamentos e diárias usadas no preenchimento das guias TISS. | ANS |
-| [RN nº 501/2022 (Padrão TISS)](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2022/res0501_01_04_2022.html) | Resolução normativa que estabelece o Padrão TISS obrigatório para troca de informações entre operadoras, prestadores e a ANS. | ANS |
-| [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
-| [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar cadastros de convênios. | ANS |
-| [Ressarcimento ao SUS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/dados-e-publicacoes-do-ressarcimento-ao-sus) | Boletins e dados oficiais da cobrança que a ANS faz às operadoras pelos atendimentos de beneficiários de planos de saúde realizados no SUS. | ANS |
-| [Lei dos Planos de Saúde](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm) | Marco legal dos planos e seguros privados de assistência à saúde. | Presidência da República |
-
-**[↑ Voltar ao índice](#índice)**
-
 ---
 
 <div align="center">
 
 ## Referências de Apoio
 
-_Legislação geral, órgãos, segurança, IA, pesquisa e financiamento, que dão contexto às três frentes principais da lista._
+_Legislação geral, órgãos, segurança, IA, pesquisa, financiamento e saúde suplementar, que dão contexto às três frentes principais da lista._
 
 </div>
+
+### Canais de Novidades
+
+_Onde o governo anuncia sistemas, normas e guias novos. O [Radar SUS](#estado-do-projeto) acompanha boa parte destes canais toda semana._
+
+| Referência | Descrição | Órgão |
+| --- | --- | --- |
+| [Notícias do Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/noticias) | Notícias oficiais do Ministério, onde são anunciadas as plataformas e os sistemas novos do SUS, em geral com o chapéu "Saúde Digital". | Ministério da Saúde |
+| [Secretaria de Informação e Saúde Digital (SEIDIGI)](https://www.gov.br/saude/pt-br/composicao/seidigi) | Página da secretaria responsável pelo DATASUS e pela RNDS, com os programas, sistemas e publicações de saúde digital. | Ministério da Saúde |
+| [Programa SUS Digital](https://www.gov.br/saude/pt-br/composicao/seidigi/sus-digital) | Página do programa de transformação digital do SUS, com as ações e os planos de estados e municípios. | Ministério da Saúde |
+| [Agenda Regulatória da ANPD](https://www.gov.br/anpd/pt-br/assuntos/regulacao/agenda-regulatoria-1) | Lista das normas que a ANPD pretende publicar, como as regras sobre dados de saúde, com o andamento de cada uma. | ANPD |
+| [Diário Oficial da União](https://www.in.gov.br/) | Publicação oficial de leis, portarias e resoluções federais, onde as normas novas passam a valer. | Imprensa Nacional |
+
+**[↑ Voltar ao índice](#índice)**
 
 ### Compliance e Transparência
 
@@ -441,6 +436,28 @@ _Legislação geral, órgãos, segurança, IA, pesquisa e financiamento, que dã
 
 **[↑ Voltar ao índice](#índice)**
 
+### Saúde Suplementar
+
+_Para hospitais e prestadores que atendem o SUS e também planos de saúde (convênios)._
+
+| Referência | Descrição | Órgão |
+| --- | --- | --- |
+| [ANS](https://www.gov.br/ans/) | Portal oficial da agência reguladora, ponto de partida para normas, padrões e sistemas da saúde suplementar. | ANS |
+| [Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss) | Padrão obrigatório para troca de informações entre operadoras e prestadores de saúde. | ANS |
+| [Terminologia Unificada da Saúde Suplementar (TUSS)](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/codigos-da-tuss) | Tabelas de códigos de procedimentos, materiais, medicamentos e diárias usadas no preenchimento das guias TISS. | ANS |
+| [RN nº 501/2022 (Padrão TISS)](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2022/res0501_01_04_2022.html) | Resolução normativa que estabelece o Padrão TISS obrigatório para troca de informações entre operadoras, prestadores e a ANS. | ANS |
+| [Rol de Procedimentos e Eventos em Saúde](https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos) | Lista de procedimentos de cobertura obrigatória pelos planos de saúde conforme regras da ANS. | ANS |
+| [Consultar Dados e Planos da Operadora](https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/consultar-dados-e-planos-da-operadora) | Consulta do registro, da situação e dos planos das operadoras na ANS, útil para validar cadastros de convênios. | ANS |
+| [Ressarcimento ao SUS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/dados-e-publicacoes-do-ressarcimento-ao-sus) | Boletins e dados oficiais da cobrança que a ANS faz às operadoras pelos atendimentos de beneficiários de planos de saúde realizados no SUS. | ANS |
+| [Lei dos Planos de Saúde](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm) | Marco legal dos planos e seguros privados de assistência à saúde. | Presidência da República |
+| [Componentes do Padrão TISS](https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss/padrao-tiss-historico-das-versoes-dos-componentes-do-padrao-tiss) | Histórico de versões e vigências de cada componente do TISS, incluindo o Componente de Comunicação, cujos schemas XML (XSD) e WSDL servem para gerar e validar as mensagens entre operadoras e prestadores. | ANS |
+| [Classificação Brasileira Hierarquizada de Procedimentos Médicos (CBHPM)](https://amb.org.br/cbhpm/) | Classificação de procedimentos médicos com códigos e portes, usada como referência de valoração na saúde suplementar. | AMB |
+| [ANS TABNET](https://www.ans.gov.br/anstabnet/) | Ferramenta para tabulação de dados de beneficiários, operadoras e planos da saúde suplementar. | ANS |
+| [D-TISS: Painel dos Dados do TISS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-e-indicadores-do-setor/d-tiss-painel-dos-dados-do-tiss) | Painel com quantidade e valores médios de procedimentos realizados por beneficiários de planos de saúde, a partir dos dados do TISS. | ANS |
+| [Dados Abertos da ANS](https://www.gov.br/ans/pt-br/acesso-a-informacao/perfil-do-setor/dados-abertos-1) | Bases abertas sobre operadoras, beneficiários e produção assistencial da saúde suplementar. | ANS |
+
+**[↑ Voltar ao índice](#índice)**
+
 ### Segurança da Informação
 
 | Referência | Descrição | Órgão |
@@ -474,14 +491,16 @@ Antes de enviar, verifique se a referência:
 - [ ] informa o órgão responsável;
 - [ ] tem descrição objetiva, em português brasileiro;
 - [ ] está na categoria correta;
-- [ ] é relevante para tecnologia em saúde no Brasil;
+- [ ] é relevante para a tecnologia no SUS;
 - [ ] evita blogs, vídeos e fontes não oficiais quando houver documentação oficial disponível.
 
 O passo a passo completo, as regras de escrita e a verificação automática de links estão no [`docs/CONTRIBUTING.md`](./docs/CONTRIBUTING.md) (em inglês).
 
 ## Estado do projeto
 
-**Em estruturação.** A lista cresce em três frentes: LGPD e privacidade, desenvolvimento de software e páginas e ferramentas oficiais. As referências de apoio dão contexto a essas frentes. O README continua sendo a porta de entrada principal: o conteúdo só será separado em outros arquivos quando isso trouxer ganho real de manutenção e navegação.
+**Em estruturação.** A lista é focada no SUS e cresce em três frentes: LGPD e privacidade, desenvolvimento de software e páginas e ferramentas oficiais. As referências de apoio, incluindo a saúde suplementar, dão contexto a essas frentes.
+
+Para não ficar para trás, o **Radar SUS** procura novidades em fontes oficiais toda segunda-feira (notícias de saúde digital do Ministério da Saúde e páginas da ANPD, da SEIDIGI, da SAES/DRAC e do PPSI) e abre uma [issue com a etiqueta `radar`](https://github.com/Luis-Fernando-R-Bueno/awesome-sus/issues?q=label%3Aradar) com o que encontrou. Cada item é avaliado antes de entrar na lista. O README continua sendo a porta de entrada principal: o conteúdo só será separado em outros arquivos quando isso trouxer ganho real de manutenção e navegação.
 
 As convenções, a missão e a visão do projeto estão em [`docs/ABOUT.md`](./docs/ABOUT.md) (em inglês).
 
@@ -502,5 +521,5 @@ Se a lista te ajudou, deixe uma estrela no repositório. Ela ajuda mais gente a 
 
 <p align="center">
   <br>
-  <strong>Feito com ❤️ para a saúde digital no Brasil.</strong>
+  <strong>Feito com ❤️ para o SUS.</strong>
 </p>

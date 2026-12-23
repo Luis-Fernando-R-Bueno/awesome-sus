@@ -1,0 +1,65 @@
+name: Radar SUS
+
+# Every week, looks for new official tools, norms and guides related to the list
+# (Ministry of Health news, ANPD, SEIDIGI, SAES/DRAC and PPSI pages) and opens an
+# issue labeled "radar" with what it found. Nothing is added to the README automatically.
+# The script is in .github/scripts/radar.mjs.
+
+on:
+  schedule:
+    # Every Monday at 11:00 UTC (08:00 Brasília time), after the link check.
+    - cron: '0 11 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write # needed to open the radar issue
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      # The links seen on the monitored pages are kept between runs in the Actions cache.
+      - name: Restore radar state
+        uses: actions/cache/restore@v4
+        with:
+          path: radar-state
+          key: radar-state-${{ github.run_id }}
+          restore-keys: radar-state-
+
+      - name: Look for news
+        id: radar
+        run: node .github/scripts/radar.mjs
+        env:
+          RADAR_DAYS: '8'
+          RADAR_STATE_DIR: radar-state
+          RADAR_OUTPUT: radar-report.md
+
+      - name: Save radar state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: radar-state
+          key: radar-state-${{ github.run_id }}
+
+      - name: Show the report in the run summary
+        if: always()
+        run: '[ -f radar-report.md ] && cat radar-report.md >> "$GITHUB_STEP_SUMMARY" || true'
+
+      - name: Open the radar issue
+        if: steps.radar.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create radar --color 14b8a6 --description "Novidades oficiais para avaliar" --force --repo "$GITHUB_REPOSITORY"
+          gh issue create --repo "$GITHUB_REPOSITORY" --label radar \
+            --title "Radar SUS: novidades até $(TZ=America/Sao_Paulo date +%d/%m/%Y)" \
+            --body-file radar-report.md

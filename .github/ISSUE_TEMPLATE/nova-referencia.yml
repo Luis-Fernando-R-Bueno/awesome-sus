@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por sugerir! Antes de enviar, veja se a referência já não está no [README](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil#índice) e confira as regras em [`docs/CONTRIBUTING.md`](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil/blob/main/docs/CONTRIBUTING.md).
+        Obrigado por sugerir! Antes de enviar, veja se a referência já não está no [README](https://github.com/Luis-Fernando-R-Bueno/awesome-sus#índice) e confira as regras em [`docs/CONTRIBUTING.md`](https://github.com/Luis-Fernando-R-Bueno/awesome-sus/blob/main/docs/CONTRIBUTING.md).
 
   - type: input
     id: nome
@@ -55,13 +55,14 @@ body:
         - "Páginas e Ferramentas Oficiais › Faturamento do SUS"
         - "Páginas e Ferramentas Oficiais › Fontes Estaduais e Municipais"
         - "Páginas e Ferramentas Oficiais › Medicamentos e Assistência Farmacêutica"
-        - "Páginas e Ferramentas Oficiais › Saúde Suplementar"
+        - "Referências de Apoio › Canais de Novidades"
         - "Referências de Apoio › Compliance e Transparência"
         - "Referências de Apoio › Financeiro"
         - "Referências de Apoio › Inteligência Artificial"
         - "Referências de Apoio › Legislação em Saúde"
         - "Referências de Apoio › Órgãos Oficiais"
         - "Referências de Apoio › Pesquisa"
+        - "Referências de Apoio › Saúde Suplementar"
         - "Referências de Apoio › Segurança da Informação"
         - "Não sei / nova categoria"
     validations:
@@ -78,8 +79,8 @@ body:
   - type: textarea
     id: motivo
     attributes:
-      label: Por que é útil para tecnologia em saúde no Brasil?
-      description: Conte como a referência ajuda quem trabalha com LGPD, desenvolvimento de software ou com as ferramentas oficiais. Cite outras categorias onde ela também caberia, se for o caso.
+      label: Por que é útil para a tecnologia no SUS?
+      description: Conte como a referência ajuda quem trabalha com LGPD, desenvolvimento de software ou com as ferramentas oficiais do SUS. Cite outras categorias onde ela também caberia, se for o caso.
 
   - type: checkboxes
     id: checklist

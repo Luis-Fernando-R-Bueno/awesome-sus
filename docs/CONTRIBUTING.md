@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve **Awesome Healthcare Brasil**! This guide explains how to suggest references, how to write each item and what happens after you submit a contribution.
+Thank you for helping improve **Awesome SUS**! This guide explains how to suggest references, how to write each item and what happens after you submit a contribution.
 
 The list itself is written in Brazilian Portuguese, and so is every item you add to it. This guide is in English, like the rest of the project documentation.
 
@@ -13,7 +13,7 @@ Before you start, it helps to know two places:
 
 | You want to... | Do this |
 |---|---|
-| Suggest a reference without editing files | Open an **issue** with the **Sugerir uma referência** form. It asks for the name, the official link, the publishing body, the category and why the reference is useful for healthcare technology in Brazil. |
+| Suggest a reference without editing files | Open an **issue** with the **Sugerir uma referência** form. It asks for the name, the official link, the publishing body, the category and why the reference is useful for technology in SUS. |
 | Add a reference yourself | Open a **pull request** following the steps below. The pull request template brings the checklist. |
 | Report a broken link, a new address or a wrong description | Open an **issue** with the **Corrigir uma referência** form, or a **pull request** with the fix and a source that backs it up. |
 
@@ -92,6 +92,21 @@ A state or municipal source must:
 - use the state or municipal body in the Órgão column, following the rule under [Writing an item](#writing-an-item).
 
 Rows in this category are sorted by state (UF) and then by name. When a federal source covers the same subject for the whole country, it comes first in its own category, and the state or municipal source only complements it.
+
+## Radar SUS
+
+The [Radar SUS](../.github/workflows/radar.yml) workflow runs every Monday (and manually, from the **Actions** tab). It opens an issue labeled `radar` with:
+
+- **Ministry of Health news** from the last 8 days about digital health, data, systems, norms or LGPD;
+- **new links on official pages** that have no dates, such as the ANPD guides and regulations, SEIDIGI, the SAES/DRAC systems and the PPSI 2.0 files. On the first run, or when the Actions cache expires, it only stores the current links as a baseline.
+
+To review a radar issue:
+
+1. For each item, decide whether it serves one of the three directions of the list. Many news items will not: the keyword filter is broad on purpose, so that nothing important is missed.
+2. If it does, add the reference to `README.md` as described in [Writing an item](#writing-an-item). Link to the official page of the tool or norm, never to the news post.
+3. Tick the item in the issue, and close the issue when every item has been reviewed.
+
+To change what the radar watches, edit the `KEYWORDS` and `PAGES` lists at the top of [`.github/scripts/radar.mjs`](../.github/scripts/radar.mjs). Each monitored page needs a `match` rule that selects only the links that matter on that page. The script has no dependencies and can be tested locally with `node .github/scripts/radar.mjs`.
 
 ## What is not accepted
 

@@ -47,4 +47,6 @@ exclude = [
   '^https?://cbo\.mte\.gov\.br',
   # CONFEF uses an anti-bot challenge that needs cookies: without them it redirects in a loop.
   '^https?://(www\.)?confef\.org\.br',
+  # The Diário Oficial da União (Imprensa Nacional) blocks automated access, but opens in a browser.
+  '^https?://(www\.)?in\.gov\.br',
 ]
